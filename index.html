@@ -8,11 +8,11 @@
 <link rel="icon" href="assets/icon.png">
 <meta property="og:title" content="Lineage Build Group | Landscaping &amp; Hardscaping">
 <meta property="og:description" content="Patios, retaining walls, walkways and full yard builds across Washington. Free estimates.">
-<meta property="og:image" content="https://lineagebuildgroup.com/assets/logo.png">
+<meta property="og:image" content="https://lineagebuildgroup.com/assets/logo-dark.png">
 <meta property="og:url" content="https://lineagebuildgroup.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 
 <!-- Meta Pixel -->
 <script>
@@ -23,229 +23,278 @@ fbq('init','1182934560896627');fbq('track','PageView');
 <!-- End Meta Pixel -->
 
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"Lineage Build Group LLC","url":"https://lineagebuildgroup.com/","telephone":"+1-425-931-4286","email":"team@lineagebuildgroup.com","image":"https://lineagebuildgroup.com/assets/logo.png","address":{"@type":"PostalAddress","addressLocality":"Bothell","addressRegion":"WA","addressCountry":"US"},"areaServed":{"@type":"State","name":"Washington"},"description":"Landscaping and hardscaping: patios, pavers, retaining walls, walkways and full yard builds.","sameAs":["https://www.facebook.com/profile.php?id=61568704526972"]}
+{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"Lineage Build Group LLC","url":"https://lineagebuildgroup.com/","telephone":"+1-425-931-4286","email":"team@lineagebuildgroup.com","image":"https://lineagebuildgroup.com/assets/logo-dark.png","address":{"@type":"PostalAddress","addressLocality":"Bothell","addressRegion":"WA","addressCountry":"US"},"areaServed":{"@type":"State","name":"Washington"},"description":"Landscaping and hardscaping: patios, pavers, retaining walls, walkways and full yard builds.","sameAs":["https://www.facebook.com/profile.php?id=61568704526972"]}
 </script>
 
 <style>
-:root{
-  --ink:#1b241f;      /* deep moss */
-  --ink-2:#26332c;
-  --stone:#c9b8a8;    /* logo beige */
-  --stone-2:#efe8e0;
-  --bark:#7a5a43;     /* logo brown */
-  --paper:#faf7f3;
-  --text:#2b2b2b;
-  --muted:#6b6b6b;
-  --radius:14px;
-}
+:root{--navy:#0C1B2A;--gold:#C8973E;--gold-2:#b5862f;--light:#F5F5F5;--text:#333;--muted:#666;--border:#E0E0E0;--white:#fff}
 *{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:Inter,system-ui,sans-serif;color:var(--text);background:var(--paper);line-height:1.6;font-size:17px}
-h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.15;color:var(--ink)}
-a{color:inherit}
-.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
-.btn{display:inline-block;padding:15px 26px;border-radius:999px;font-weight:600;text-decoration:none;transition:transform .15s,background .15s;border:2px solid transparent;cursor:pointer;font-size:16px}
-.btn:hover{transform:translateY(-1px)}
-.btn-primary{background:var(--stone);color:var(--ink)}
-.btn-primary:hover{background:#d8c9bb}
-.btn-ghost{border-color:rgba(239,232,224,.45);color:var(--stone-2)}
-.btn-ghost:hover{border-color:var(--stone-2)}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:Inter,system-ui,sans-serif;line-height:1.6;color:var(--text);background:var(--white)}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;color:var(--navy);line-height:1.2}
+a{color:var(--gold);text-decoration:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 1.5rem}
+.btn{display:inline-block;background:var(--gold);color:var(--navy);font-weight:600;padding:.9rem 1.8rem;border-radius:4px;border:2px solid var(--gold);transition:.2s;cursor:pointer;font-size:1rem;font-family:inherit}
+.btn:hover{background:var(--gold-2);border-color:var(--gold-2);color:var(--navy)}
+.btn-outline{background:transparent;color:#fff;border-color:#fff}
+.btn-outline:hover{background:#fff;color:var(--navy);border-color:#fff}
 
-/* header */
-header{position:sticky;top:0;z-index:50;background:var(--ink);border-bottom:1px solid rgba(201,184,168,.15)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
-.nav img{height:52px;width:auto;display:block}
-.nav-links{display:flex;gap:26px;align-items:center}
-.nav-links a{color:var(--stone-2);text-decoration:none;font-size:15px;opacity:.85}
-.nav-links a:hover{opacity:1}
-.nav-links .btn{padding:10px 18px;opacity:1}
-@media(max-width:760px){.nav-links a:not(.btn){display:none}}
+/* top bar */
+.top-bar{background:var(--navy);color:#fff;font-size:.875rem;padding:.6rem 0}
+.top-bar .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+.top-left{display:flex;gap:2rem;flex-wrap:wrap}
+.top-left a,.top-left span{color:#fff;display:flex;align-items:center;gap:.45rem}
+.top-left svg{width:14px;height:14px;fill:currentColor}
+.badge{background:var(--gold);color:var(--navy);padding:.25rem .75rem;border-radius:3px;font-weight:600;font-size:.75rem}
+@media(max-width:760px){.top-bar{display:none}}
+
+/* nav */
+.navbar{background:#fff;box-shadow:0 2px 10px rgba(12,27,42,.1);position:sticky;top:0;z-index:100}
+.navbar .wrap{display:flex;justify-content:space-between;align-items:center;height:76px}
+.navbar img{height:58px;display:block}
+.nav-links{display:flex;gap:2rem;align-items:center}
+.nav-links a:not(.btn){color:var(--navy);font-weight:500;font-size:.95rem}
+.nav-links a:not(.btn):hover{color:var(--gold)}
+.nav-links .btn{padding:.65rem 1.3rem}
+@media(max-width:860px){.nav-links a:not(.btn){display:none}}
 
 /* hero */
-.hero{background:
-  radial-gradient(1200px 500px at 85% -10%,rgba(201,184,168,.16),transparent 60%),
-  repeating-linear-gradient(90deg,rgba(255,255,255,.025) 0 2px,transparent 2px 120px),
-  repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 2px,transparent 2px 60px),
-  var(--ink);
-  color:var(--stone-2);padding:110px 0 120px;position:relative;overflow:hidden}
-.hero .eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:13px;color:var(--stone);margin-bottom:18px}
-.hero h1{color:#fff;font-size:clamp(40px,6.2vw,74px);max-width:15ch;margin-bottom:22px}
-.hero h1 em{font-style:italic;color:var(--stone)}
-.hero p.lede{font-size:clamp(18px,2vw,21px);max-width:44ch;opacity:.9;margin-bottom:34px}
-.hero .ctas{display:flex;gap:14px;flex-wrap:wrap}
-.trust{display:flex;gap:28px;flex-wrap:wrap;margin-top:54px;font-size:14px;color:var(--stone)}
-.trust span::before{content:"— ";opacity:.6}
+.hero{position:relative;color:#fff;text-align:center;padding:7.5rem 0 4.5rem;
+  background:linear-gradient(rgba(12,27,42,.72),rgba(12,27,42,.78)),url("https://images.unsplash.com/photo-1778869290979-6f09567a0eee?w=1920&q=75&auto=format&fit=crop") center/cover no-repeat,var(--navy)}
+.hero h1{color:#fff;font-size:clamp(2.3rem,5.5vw,3.8rem);max-width:18ch;margin:0 auto 1.25rem}
+.hero p{font-size:clamp(1.05rem,2vw,1.25rem);max-width:46ch;margin:0 auto 2.2rem;opacity:.92}
+.hero .ctas{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+.stats{display:flex;justify-content:center;gap:clamp(2rem,8vw,6rem);margin-top:4rem;flex-wrap:wrap}
+.stat strong{display:block;font-family:"Playfair Display",serif;color:var(--gold);font-size:clamp(2rem,4vw,2.8rem);line-height:1.1}
+.stat span{font-size:.95rem}
 
-/* sections */
-section{padding:96px 0}
-.kicker{text-transform:uppercase;letter-spacing:.16em;font-size:12.5px;color:var(--bark);font-weight:600;margin-bottom:12px}
-.sec-title{font-size:clamp(30px,4vw,44px);margin-bottom:16px;max-width:20ch}
-.sec-sub{color:var(--muted);max-width:56ch;margin-bottom:48px}
+/* feature strip */
+.features{background:var(--light);padding:3.5rem 0}
+.features .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:2rem;text-align:center}
+.features h3{font-size:1.15rem;margin:.6rem 0 .35rem}
+.features p{font-size:.92rem;color:var(--muted)}
+.icon{width:44px;height:44px;color:var(--gold);margin:0 auto;display:block}
 
-.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
-.card{background:#fff;border:1px solid #e9e1d8;border-radius:var(--radius);padding:30px 26px}
-.card .num{font-family:Fraunces,serif;color:var(--bark);font-size:15px;margin-bottom:22px;display:block}
-.card h3{font-size:23px;margin-bottom:10px}
-.card p{color:var(--muted);font-size:15.5px}
+section{padding:5.5rem 0}
+.sec-head{text-align:center;max-width:680px;margin:0 auto 3.5rem}
+.sec-head h2{font-size:clamp(2rem,4vw,2.6rem);margin-bottom:.9rem}
+.sec-head p{color:var(--muted)}
 
-.why{background:var(--stone-2)}
-.why-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:60px;align-items:start}
-@media(max-width:860px){.why-grid{grid-template-columns:1fr;gap:30px}}
-.why ul{list-style:none;display:grid;gap:22px}
-.why li{padding-left:22px;border-left:2px solid var(--bark)}
-.why li strong{display:block;font-family:Fraunces,serif;font-size:20px;color:var(--ink);font-weight:600}
-.why li span{color:var(--muted);font-size:15.5px}
+/* services */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.75rem}
+.card{background:#fff;border:1px solid var(--border);border-radius:6px;padding:2.4rem 1.8rem;text-align:center;box-shadow:0 4px 16px rgba(12,27,42,.05);transition:.2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgba(12,27,42,.1)}
+.card .icon{width:52px;height:52px;margin-bottom:1.1rem}
+.card h3{font-size:1.3rem;margin-bottom:.75rem}
+.card p{color:var(--muted);font-size:.95rem}
 
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:28px;counter-reset:s}
+/* about */
+.about{background:var(--light)}
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+@media(max-width:860px){.about .wrap{grid-template-columns:1fr;gap:2rem}}
+.about h2{font-size:clamp(2rem,4vw,2.6rem);margin-bottom:1.2rem}
+.about p{color:var(--muted);margin-bottom:1rem}
+.checks{list-style:none;display:grid;gap:1rem}
+.checks li{background:#fff;border-left:4px solid var(--gold);padding:1.1rem 1.3rem;border-radius:4px;box-shadow:0 2px 10px rgba(12,27,42,.05)}
+.checks strong{display:block;color:var(--navy);font-family:"Playfair Display",serif;font-size:1.1rem}
+.checks span{color:var(--muted);font-size:.93rem}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:2rem;counter-reset:s;text-align:center}
 .step{counter-increment:s}
-.step::before{content:"0" counter(s);font-family:Fraunces,serif;font-size:42px;color:var(--stone);display:block;line-height:1;margin-bottom:12px}
-.step h3{font-size:20px;margin-bottom:6px}
-.step p{color:var(--muted);font-size:15.5px}
+.step::before{content:counter(s);display:flex;align-items:center;justify-content:center;width:56px;height:56px;margin:0 auto 1rem;border-radius:50%;background:var(--navy);color:var(--gold);font-family:"Playfair Display",serif;font-size:1.4rem;font-weight:700}
+.step h3{font-size:1.2rem;margin-bottom:.4rem}
+.step p{color:var(--muted);font-size:.95rem}
 
 /* quote */
-.quote{background:var(--ink);color:var(--stone-2)}
-.quote .sec-title{color:#fff}
-.quote .sec-sub{color:var(--stone)}
-.quote-grid{display:grid;grid-template-columns:1fr 1.25fr;gap:56px}
-@media(max-width:860px){.quote-grid{grid-template-columns:1fr}}
-.contact-line{margin-top:28px;display:grid;gap:10px;font-size:16px}
-.contact-line a{color:#fff;text-decoration:none;border-bottom:1px solid rgba(201,184,168,.4)}
-form{background:var(--ink-2);border:1px solid rgba(201,184,168,.18);border-radius:var(--radius);padding:30px;display:grid;gap:16px}
-.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.quote{background:linear-gradient(rgba(12,27,42,.93),rgba(12,27,42,.93)),url("https://images.unsplash.com/photo-1778869290979-6f09567a0eee?w=1600&q=60&auto=format&fit=crop") center/cover,var(--navy);color:#fff}
+.quote .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:4rem;align-items:start}
+@media(max-width:860px){.quote .wrap{grid-template-columns:1fr;gap:2.5rem}}
+.quote h2{color:#fff;font-size:clamp(2rem,4vw,2.6rem);margin-bottom:1rem}
+.quote .lead{opacity:.9;margin-bottom:2rem}
+.quote .phone{display:block;font-family:"Playfair Display",serif;font-size:1.8rem;color:var(--gold);margin-bottom:.4rem}
+.quote .meta{opacity:.85;font-size:.95rem;display:grid;gap:.3rem}
+.quote .meta a{color:#fff;text-decoration:underline;text-decoration-color:rgba(200,151,62,.6)}
+form{background:#fff;color:var(--text);border-radius:6px;padding:2rem;display:grid;gap:1rem;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+form h3{font-size:1.4rem;margin-bottom:.2rem}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
 @media(max-width:560px){.row{grid-template-columns:1fr}}
-label{font-size:13.5px;color:var(--stone);display:block;margin-bottom:6px}
-input,select,textarea{width:100%;padding:13px 14px;border-radius:10px;border:1px solid rgba(201,184,168,.25);background:#1f2a24;color:#fff;font:inherit;font-size:16px}
-input:focus,select:focus,textarea:focus{outline:2px solid var(--stone);outline-offset:1px}
+label{display:block;font-size:.85rem;font-weight:500;color:var(--navy);margin-bottom:.3rem}
+input,select,textarea{width:100%;padding:.8rem .9rem;border:1px solid var(--border);border-radius:4px;font:inherit;font-size:1rem;background:#fff;color:var(--text)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);border-color:var(--gold)}
 textarea{min-height:110px;resize:vertical}
-form .btn{width:100%;margin-top:4px}
-.fine{font-size:12.5px;color:var(--stone);opacity:.75}
+form .btn{width:100%;padding:1rem}
+.fine{font-size:.78rem;color:var(--muted);text-align:center}
 .hp{position:absolute;left:-9999px}
 
-footer{background:#141b17;color:var(--stone);padding:40px 0;font-size:14px}
-.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
-.foot img{height:44px}
-.foot a{color:var(--stone)}
+/* footer */
+footer{background:var(--navy);color:rgba(255,255,255,.8);padding:4rem 0 2rem;font-size:.93rem}
+.foot{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:2.5rem}
+@media(max-width:760px){.foot{grid-template-columns:1fr}}
+.foot img{height:80px;margin-bottom:1rem}
+footer h4{font-family:"Playfair Display",serif;color:#fff;font-size:1.1rem;margin-bottom:1rem}
+footer ul{list-style:none;display:grid;gap:.5rem}
+footer a{color:rgba(255,255,255,.8)}
+footer a:hover{color:var(--gold)}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:3rem;padding-top:1.5rem;font-size:.82rem;text-align:center;opacity:.7}
 
+/* mobile call bar */
 .call-bar{display:none}
 @media(max-width:760px){
-  .call-bar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:60;gap:1px;background:var(--ink)}
-  .call-bar a{flex:1;text-align:center;padding:15px;font-weight:600;text-decoration:none;color:var(--ink);background:var(--stone)}
-  .call-bar a+a{background:var(--stone-2)}
-  body{padding-bottom:54px}
+  .call-bar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:200}
+  .call-bar a{flex:1;text-align:center;padding:1rem;font-weight:600}
+  .call-bar a:first-child{background:var(--navy);color:#fff}
+  .call-bar a:last-child{background:var(--gold);color:var(--navy)}
+  body{padding-bottom:56px}
 }
 </style>
 </head>
 <body>
 
-<header>
-  <div class="wrap nav">
-    <a href="#top" aria-label="Lineage Build Group home"><img src="assets/logo.png" alt="Lineage Build Group LLC"></a>
-    <nav class="nav-links">
-      <a href="#services">Services</a>
-      <a href="#why">Why us</a>
-      <a href="#process">How it works</a>
-      <a href="tel:+14259314286">(425) 931-4286</a>
-      <a class="btn btn-primary" href="#quote">Free estimate</a>
-    </nav>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="i-pavers" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="4" y="8" width="18" height="10" rx="1"/><rect x="26" y="8" width="18" height="10" rx="1"/><rect x="4" y="22" width="10" height="10" rx="1"/><rect x="18" y="22" width="26" height="10" rx="1"/><rect x="4" y="36" width="24" height="6" rx="1"/><rect x="32" y="36" width="12" height="6" rx="1"/></symbol>
+  <symbol id="i-wall" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 42h40"/><rect x="6" y="30" width="12" height="8"/><rect x="18" y="30" width="12" height="8"/><rect x="30" y="30" width="12" height="8"/><rect x="12" y="22" width="12" height="8"/><rect x="24" y="22" width="12" height="8"/><path d="M8 22c4-8 10-12 16-12s12 4 16 12" stroke-dasharray="3 3"/></symbol>
+  <symbol id="i-path" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 44 22 4M30 44 26 4"/><path d="M17.5 36h13M18.5 27h11M19.5 19h9M20.5 11h7"/></symbol>
+  <symbol id="i-yard" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 42h40"/><path d="M14 42V28"/><circle cx="14" cy="20" r="9"/><path d="M28 42c0-6 4-10 8-10s6 3 6 6"/><path d="M24 42c0-4-2-7-6-7"/></symbol>
+  <symbol id="i-user" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="24" cy="16" r="8"/><path d="M8 42c2-9 8-13 16-13s14 4 16 13"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M24 4 8 10v12c0 10 7 18 16 22 9-4 16-12 16-22V10z"/><path d="m17 24 5 5 9-10"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 4h17l9 9v31H12z"/><path d="M29 4v9h9M18 24h14M18 31h14M18 38h9"/></symbol>
+  <symbol id="i-home" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 22 24 7l18 15"/><path d="M11 18v24h26V18"/><path d="M20 42V30h8v12"/></symbol>
+</svg>
+
+<div class="top-bar">
+  <div class="wrap">
+    <div class="top-left">
+      <a href="tel:+14259314286"><svg><use href="#i-phone"/></svg>(425) 931-4286</a>
+      <a href="mailto:team@lineagebuildgroup.com"><svg><use href="#i-mail"/></svg>team@lineagebuildgroup.com</a>
+      <span><svg><use href="#i-pin"/></svg>Serving Washington</span>
+    </div>
+    <span class="badge">Licensed &amp; Bonded</span>
   </div>
-</header>
+</div>
+
+<nav class="navbar">
+  <div class="wrap">
+    <a href="#top" aria-label="Lineage Build Group home"><img src="assets/logo-dark.png" alt="Lineage Build Group LLC"></a>
+    <div class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#process">Process</a>
+      <a href="#estimate">Contact</a>
+      <a class="btn" href="#estimate">Get Free Estimate</a>
+    </div>
+  </div>
+</nav>
 
 <main id="top">
   <section class="hero">
     <div class="wrap">
-      <p class="eyebrow">Landscaping &amp; hardscaping · Washington</p>
-      <h1>Patios, walls &amp; yards <em>built to last.</em></h1>
-      <p class="lede">Lineage Build Group is a family-run crew. You work directly with the owner from the first walk-through to the last paver.</p>
+      <h1>Landscaping &amp; Hardscaping Built to Last</h1>
+      <p>Patios, retaining walls, walkways and full yard builds across Washington, from a family-run crew where you work directly with the owner.</p>
       <div class="ctas">
-        <a class="btn btn-primary" href="#quote">Get a free estimate</a>
-        <a class="btn btn-ghost" href="tel:+14259314286">Call (425) 931-4286</a>
+        <a class="btn" href="#estimate">Get Free Estimate</a>
+        <a class="btn btn-outline" href="tel:+14259314286">Call (425) 931-4286</a>
       </div>
-      <div class="trust">
-        <span>Licensed &amp; bonded</span>
-        <span>Family-run</span>
-        <span>Free estimates</span>
+      <div class="stats">
+        <div class="stat"><strong>Free</strong><span>Written Estimates</span></div>
+        <div class="stat"><strong>1:1</strong><span>With the Owner</span></div>
+        <div class="stat"><strong>WA</strong><span>Licensed &amp; Bonded</span></div>
       </div>
     </div>
   </section>
 
+  <div class="features">
+    <div class="wrap">
+      <div><svg class="icon"><use href="#i-shield"/></svg><h3>Licensed &amp; Bonded</h3><p>Fully licensed and bonded in Washington State</p></div>
+      <div><svg class="icon"><use href="#i-doc"/></svg><h3>Free Estimates</h3><p>No-obligation, written estimates on every project</p></div>
+      <div><svg class="icon"><use href="#i-user"/></svg><h3>Owner-Direct</h3><p>One point of contact from walk-through to cleanup</p></div>
+      <div><svg class="icon"><use href="#i-home"/></svg><h3>Family-Run</h3><p>A small crew that treats your property like its own</p></div>
+    </div>
+  </div>
+
   <section id="services">
     <div class="wrap">
-      <p class="kicker">What we build</p>
-      <h2 class="sec-title">Outdoor work, start to finish.</h2>
-      <p class="sec-sub">One crew handles the layout, the base and the finish work, so nothing falls between two contractors.</p>
-      <div class="services">
-        <div class="card"><span class="num">01</span><h3>Patios &amp; pavers</h3><p>Paver, stone and concrete patios with a properly compacted base, so they stay level through Washington winters.</p></div>
-        <div class="card"><span class="num">02</span><h3>Retaining walls</h3><p>Block and stone walls that hold back slopes, add flat usable yard and handle drainage behind the wall.</p></div>
-        <div class="card"><span class="num">03</span><h3>Walkways &amp; steps</h3><p>Paths and steps that connect the driveway, the door and the backyard, with footing you can trust in the rain.</p></div>
-        <div class="card"><span class="num">04</span><h3>Full yard builds</h3><p>Combining hardscape, planting and grading into one plan for a yard you'll actually use.</p></div>
+      <div class="sec-head">
+        <h2>Our Services</h2>
+        <p>One crew handles the layout, the base and the finish work, so nothing falls between two contractors.</p>
+      </div>
+      <div class="cards">
+        <div class="card"><svg class="icon"><use href="#i-pavers"/></svg><h3>Patios &amp; Pavers</h3><p>Paver, stone and concrete patios built on a properly compacted base, so they stay level and drain right.</p></div>
+        <div class="card"><svg class="icon"><use href="#i-wall"/></svg><h3>Retaining Walls</h3><p>Block and stone walls that hold back slopes, create flat usable yard and manage drainage behind the wall.</p></div>
+        <div class="card"><svg class="icon"><use href="#i-path"/></svg><h3>Walkways &amp; Steps</h3><p>Paths and steps that connect the driveway, the front door and the backyard, with solid footing in the rain.</p></div>
+        <div class="card"><svg class="icon"><use href="#i-yard"/></svg><h3>Full Yard Builds</h3><p>Hardscape, planting and grading combined into one plan, built by one crew, for a yard you'll actually use.</p></div>
       </div>
     </div>
   </section>
 
   <!--
-    PROJECT GALLERY — add once real landscaping/hardscaping photos are ready.
-    Put photos in /assets/projects/ and uncomment this section.
-  <section id="work">
+    PROJECT GALLERY: add once real landscaping/hardscaping photos are ready.
+    Put photos in /assets/projects/ and uncomment.
+  <section id="projects" style="background:var(--light)">
     <div class="wrap">
-      <p class="kicker">Recent work</p>
-      <h2 class="sec-title">Projects</h2>
-      <div class="services">
-        <img src="assets/projects/project-1.jpg" alt="Describe the project" style="width:100%;border-radius:14px">
+      <div class="sec-head"><h2>Recent Projects</h2></div>
+      <div class="cards">
+        <img src="assets/projects/project-1.jpg" alt="Describe the project" style="width:100%;border-radius:6px">
       </div>
     </div>
   </section>
   -->
 
-  <section id="why" class="why">
-    <div class="wrap why-grid">
+  <section id="about" class="about">
+    <div class="wrap">
       <div>
-        <p class="kicker">Why Lineage</p>
-        <h2 class="sec-title">You know who's building your yard.</h2>
-        <p class="sec-sub">No sales rep handing you off to a crew you've never met. The person who quotes the job is the person accountable for it.</p>
+        <h2>About Lineage Build Group</h2>
+        <p>Lineage Build Group is a family-run, licensed and bonded contractor based in Bothell, building outdoor spaces for homeowners across Washington.</p>
+        <p>No sales rep handing you off to a crew you've never met. The person who walks your yard and writes your estimate is the person accountable for the finished job.</p>
+        <a class="btn" href="#estimate" style="margin-top:.75rem">Talk to the Owner</a>
       </div>
-      <ul>
+      <ul class="checks">
         <li><strong>Work direct with the owner</strong><span>One point of contact from estimate to cleanup.</span></li>
-        <li><strong>Family-run</strong><span>A small crew that treats your property like a neighbor's.</span></li>
-        <li><strong>Licensed &amp; bonded</strong><span>Registered and bonded in Washington State.</span></li>
-        <li><strong>Free, written estimates</strong><span>A clear scope and price before any work starts.</span></li>
+        <li><strong>Built on the right base</strong><span>Excavation, compaction and drainage done before anything pretty goes on top.</span></li>
+        <li><strong>Clear, written estimates</strong><span>Scope, materials and price agreed before work starts.</span></li>
+        <li><strong>Clean job sites</strong><span>We leave your property the way we'd want ours left.</span></li>
       </ul>
     </div>
   </section>
 
   <section id="process">
     <div class="wrap">
-      <p class="kicker">How it works</p>
-      <h2 class="sec-title">Four steps, no surprises.</h2>
-      <p class="sec-sub">Here's what happens after you reach out.</p>
+      <div class="sec-head">
+        <h2>How It Works</h2>
+        <p>Four steps from first call to finished yard.</p>
+      </div>
       <div class="steps">
-        <div class="step"><h3>Tell us about your yard</h3><p>Send the form below or call. Photos help.</p></div>
-        <div class="step"><h3>Walk the site</h3><p>We come out, measure and talk through options with you.</p></div>
-        <div class="step"><h3>Get a written estimate</h3><p>Scope, materials and price, all in writing.</p></div>
-        <div class="step"><h3>We build it</h3><p>Same crew start to finish, and we clean up when we're done.</p></div>
+        <div class="step"><h3>Tell Us About Your Yard</h3><p>Send the form below or call. Photos help.</p></div>
+        <div class="step"><h3>Site Walk-Through</h3><p>We come out, measure and talk through options with you.</p></div>
+        <div class="step"><h3>Written Estimate</h3><p>Scope, materials and price, all in writing.</p></div>
+        <div class="step"><h3>We Build It</h3><p>Same crew start to finish, cleaned up when we're done.</p></div>
       </div>
     </div>
   </section>
 
-  <section id="quote" class="quote">
-    <div class="wrap quote-grid">
+  <section id="estimate" class="quote">
+    <div class="wrap">
       <div>
-        <p class="kicker" style="color:var(--stone)">Free estimate</p>
-        <h2 class="sec-title">Let's look at your yard.</h2>
-        <p class="sec-sub">Tell us a little about the project and we'll reach out to schedule a walk-through.</p>
-        <div class="contact-line">
-          <div>Call or text: <a href="tel:+14259314286">(425) 931-4286</a></div>
-          <div>Email: <a href="mailto:team@lineagebuildgroup.com">team@lineagebuildgroup.com</a></div>
+        <h2>Get Your Free Estimate</h2>
+        <p class="lead">Tell us a little about your project and we'll reach out to schedule a walk-through.</p>
+        <a class="phone" href="tel:+14259314286">(425) 931-4286</a>
+        <div class="meta">
+          <div>Call or text</div>
+          <div><a href="mailto:team@lineagebuildgroup.com">team@lineagebuildgroup.com</a></div>
           <div>Based in Bothell · Serving Washington</div>
         </div>
       </div>
 
       <form id="quote-form" action="https://formsubmit.co/team@lineagebuildgroup.com" method="POST">
+        <h3>Request an Estimate</h3>
         <input type="hidden" name="_subject" value="New estimate request: lineagebuildgroup.com">
         <input type="hidden" name="_next" value="https://lineagebuildgroup.com/thanks.html">
         <input type="hidden" name="_captcha" value="false">
         <input type="hidden" name="_template" value="table">
         <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-
         <div class="row">
           <div><label for="name">Name</label><input id="name" name="name" required autocomplete="name"></div>
           <div><label for="phone">Phone</label><input id="phone" name="phone" type="tel" required autocomplete="tel"></div>
@@ -273,7 +322,7 @@ footer{background:#141b17;color:var(--stone);padding:40px 0;font-size:14px}
             </select></div>
         </div>
         <div><label for="details">Tell us about the project</label><textarea id="details" name="details" placeholder="Size, what's there now, what you'd like…"></textarea></div>
-        <button class="btn btn-primary" type="submit">Request my free estimate</button>
+        <button class="btn" type="submit">Request My Free Estimate</button>
         <p class="fine">We'll only use your info to follow up about your project.</p>
       </form>
     </div>
@@ -281,16 +330,38 @@ footer{background:#141b17;color:var(--stone);padding:40px 0;font-size:14px}
 </main>
 
 <footer>
-  <div class="wrap foot">
-    <img src="assets/logo.png" alt="Lineage Build Group LLC">
-    <div>Lineage Build Group LLC · Licensed &amp; bonded in Washington<!-- TODO: add WA contractor registration # here --></div>
-    <div><a href="https://www.facebook.com/profile.php?id=61568704526972">Facebook</a> · © <span id="yr">2026</span></div>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <img src="assets/logo.png" alt="Lineage Build Group LLC">
+        <p>Family-run landscaping and hardscaping across Washington. Licensed &amp; bonded.<!-- TODO: add WA contractor registration # --></p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Patios &amp; Pavers</a></li>
+          <li><a href="#services">Retaining Walls</a></li>
+          <li><a href="#services">Walkways &amp; Steps</a></li>
+          <li><a href="#services">Full Yard Builds</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+14259314286">(425) 931-4286</a></li>
+          <li><a href="mailto:team@lineagebuildgroup.com">team@lineagebuildgroup.com</a></li>
+          <li>Based in Bothell, WA</li>
+          <li><a href="https://www.facebook.com/profile.php?id=61568704526972">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">© <span id="yr">2026</span> Lineage Build Group LLC. All rights reserved.</div>
   </div>
 </footer>
 
 <div class="call-bar">
-  <a href="tel:+14259314286">Call</a>
-  <a href="#quote">Free estimate</a>
+  <a href="tel:+14259314286">Call Now</a>
+  <a href="#estimate">Free Estimate</a>
 </div>
 
 <script>
