@@ -335,14 +335,9 @@ footer a:hover{color:var(--gold)}
         </div>
       </div>
 
-      <form id="quote-form" action="https://formsubmit.co/kellybuergel@gmail.com" method="POST">
+      <form id="quote-form" action="https://script.google.com/macros/s/AKfycbzCOP-TkZhIMCQqXuP15yedSdYZ9-bURnhBHTZBkPNgavpQ_VtjT4MGFFN5eIrxd0Ol/exec" method="POST">
         <h3>Request an Estimate</h3>
-        <input type="hidden" name="_subject" value="New estimate request: lineagebuildgroup.com">
-        <input type="hidden" name="_next" value="https://lineagebuildgroup.com/thanks.html">
-        <input type="hidden" name="_captcha" value="false">
-        <input type="hidden" name="_template" value="table">
-        <input type="hidden" name="_cc" value="team@nickspouches.com,team@lineagebuildgroup.com">
-        <input type="hidden" name="_autoresponse" value="Thanks for reaching out to Lineage Build Group! We got your estimate request and will call you shortly to set up a time to look at your yard. Need us sooner? Call or text (425) 931-4286.">
+        <input type="hidden" name="source" value="Website">
         <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
         <div class="row">
           <div><label for="name">Name</label><input id="name" name="name" required autocomplete="name"></div>
@@ -379,7 +374,8 @@ footer a:hover{color:var(--gold)}
             </select></div>
         </div>
         <div><label for="details">Tell us about the project</label><textarea id="details" name="details" placeholder="Size, what's there now, what you'd like…"></textarea></div>
-        <button class="btn" type="submit">Request My Free Estimate</button>
+        <button class="btn" type="submit" id="quote-btn">Request My Free Estimate</button>
+        <p class="fine" id="quote-err" style="display:none;color:#b00020">Something went wrong. Please call or text (425) 931-4286.</p>
         <p class="fine">We'll only use your info to follow up about your project.</p>
       </form>
     </div>
@@ -424,6 +420,19 @@ footer a:hover{color:var(--gold)}
 
 <script>
 document.getElementById('yr').textContent=new Date().getFullYear();
+document.getElementById('quote-form').addEventListener('submit',async function(ev){
+  ev.preventDefault();
+  const f=this, b=document.getElementById('quote-btn');
+  b.disabled=true; b.textContent='Sending…';
+  try{
+    await fetch(f.action,{method:'POST',mode:'no-cors',body:new URLSearchParams(new FormData(f))});
+    window.location.href='thanks.html';
+  }catch(err){
+    b.disabled=false; b.textContent='Request My Free Estimate';
+    document.getElementById('quote-err').style.display='block';
+  }
+});
+
 document.querySelectorAll('a[href^="tel:"]').forEach(a=>a.addEventListener('click',()=>{if(window.fbq)fbq('track','Contact',{method:'phone'})}));
 </script>
 </body>
